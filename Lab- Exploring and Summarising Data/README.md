@@ -25,20 +25,20 @@ By completing this lab, you will be able to:
 Your project should follow the structure below:
 
 ```text
-eda-lab/
+Lab_Exploratory_Data_Analysis/
 │
 ├── data/
-│   └── validated_dataset.csv
+│   └── validated_dataset.csv 
 │
 ├── notebooks/
-│   └── exploratory_data_analysis_lab.ipynb
+│   ├── exploratory_data_analysis_lab.ipynb
+│   └── exploratory_data_analysis_lab_solution.ipynb
 │
 ├── output/
-│   ├── figures/
-│   └── summary_tables.csv
+│   └── figures/
 │
-├── README.md
-└── .git/
+└── README.md
+
 ```
 ## Folder Descriptions
 
