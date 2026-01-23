@@ -32,7 +32,7 @@ Lab_Exploratory_Data_Analysis/
 │
 ├── notebooks/
 │   ├── exploratory_data_analysis_lab.ipynb
-│   └── exploratory_data_analysis_lab_solution.ipynb
+│
 │
 ├── output/
 │   └── figures/
