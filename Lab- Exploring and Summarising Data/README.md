@@ -1,4 +1,4 @@
-# Lab — Exploring and Summarising Data
+# Lab: Exploring and Summarising Data
 
 In this lab, you will conduct **Exploratory Data Analysis (EDA)** using Pandas to better understand a validated dataset.
 
